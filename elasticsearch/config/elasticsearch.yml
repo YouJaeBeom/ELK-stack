@@ -1,0 +1,10 @@
+cluster.name: "elk-analytics-cluster"
+network.host: 0.0.0.0
+discovery.type: single-node
+
+xpack.security.enabled: false
+xpack.security.http.ssl.enabled: false
+xpack.security.transport.ssl.enabled: false
+
+indices.query.bool.max_clause_count: 4096
+action.destructive_requires_name: true
